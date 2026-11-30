@@ -1,0 +1,1256 @@
+{
+  "schemaVersion": 5,
+  "org": "bootc-dev",
+  "period": "2026-W48",
+  "bot": "bootc-bot[bot]",
+  "repositoryFilter": null,
+  "interval": {
+    "start": "2026-11-23T00:00:00.000Z",
+    "end": "2026-11-30T00:00:00.000Z"
+  },
+  "repositories": [
+    {
+      "name": ".github",
+      "url": "https://github.com/bootc-dev/.github",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": ".project",
+      "url": "https://github.com/bootc-dev/.project",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "actions",
+      "url": "https://github.com/bootc-dev/actions",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {
+        "review": {
+          "skipped": 1
+        }
+      }
+    },
+    {
+      "name": "agent-skills",
+      "url": "https://github.com/bootc-dev/agent-skills",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "agentic-sandbox",
+      "url": "https://github.com/bootc-dev/agentic-sandbox",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "bcvk",
+      "url": "https://github.com/bootc-dev/bcvk",
+      "issuesCreated": 0,
+      "prsCreated": 2,
+      "prsMerged": 1,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 2,
+        "assistedByAi": 1,
+        "generatedByAi": 0
+      },
+      "workflows": {
+        "review": {
+          "skipped": 4
+        }
+      }
+    },
+    {
+      "name": "bink",
+      "url": "https://github.com/bootc-dev/bink",
+      "issuesCreated": 0,
+      "prsCreated": 2,
+      "prsMerged": 1,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 2,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "bootc",
+      "url": "https://github.com/bootc-dev/bootc",
+      "issuesCreated": 5,
+      "prsCreated": 18,
+      "prsMerged": 15,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 23,
+        "assistedByAi": 4,
+        "generatedByAi": 6
+      },
+      "workflows": {
+        "review": {
+          "skipped": 51
+        },
+        "fix": {
+          "skipped": 3
+        },
+        "drafter": {
+          "skipped": 2
+        }
+      }
+    },
+    {
+      "name": "bootc-dev.github.io",
+      "url": "https://github.com/bootc-dev/bootc-dev.github.io",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "bootc-operator",
+      "url": "https://github.com/bootc-dev/bootc-operator",
+      "issuesCreated": 0,
+      "prsCreated": 3,
+      "prsMerged": 3,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 3,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "canon-json-rs",
+      "url": "https://github.com/bootc-dev/canon-json-rs",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "cgwalters-ci-sandbox",
+      "url": "https://github.com/bootc-dev/cgwalters-ci-sandbox",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "cgwalters-devspace-sandbox",
+      "url": "https://github.com/bootc-dev/cgwalters-devspace-sandbox",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "community",
+      "url": "https://github.com/bootc-dev/community",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "containers-image-proxy-rs",
+      "url": "https://github.com/bootc-dev/containers-image-proxy-rs",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "gh-agentic-workflows",
+      "url": "https://github.com/bootc-dev/gh-agentic-workflows",
+      "issuesCreated": 0,
+      "prsCreated": 1,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 1,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {
+        "review": {
+          "skipped": 1
+        }
+      }
+    },
+    {
+      "name": "infra",
+      "url": "https://github.com/bootc-dev/infra",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {
+        "review": {
+          "skipped": 6
+        }
+      }
+    },
+    {
+      "name": "jmarrero-devspace-sandbox",
+      "url": "https://github.com/bootc-dev/jmarrero-devspace-sandbox",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "jsonrpc-fdpass",
+      "url": "https://github.com/bootc-dev/jsonrpc-fdpass",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "jsonrpc-fdpass-go",
+      "url": "https://github.com/bootc-dev/jsonrpc-fdpass-go",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "linux-kernel-cmdline",
+      "url": "https://github.com/bootc-dev/linux-kernel-cmdline",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "ocidir-rs",
+      "url": "https://github.com/bootc-dev/ocidir-rs",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    },
+    {
+      "name": "operator-ci-sandbox",
+      "url": "https://github.com/bootc-dev/operator-ci-sandbox",
+      "issuesCreated": 0,
+      "prsCreated": 0,
+      "prsMerged": 0,
+      "agentLabelSignals": {},
+      "agentBranchPrs": 0,
+      "attribution": {
+        "cohort": "items_created_in_period",
+        "items": 0,
+        "assistedByAi": 0,
+        "generatedByAi": 0
+      },
+      "workflows": {}
+    }
+  ],
+  "items": [],
+  "workflowRuns": [
+    {
+      "repository": "actions",
+      "id": 46207685089,
+      "url": "https://github.com/bootc-dev/actions/actions/runs/46207685089",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T00:42:32Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 62,
+          "url": "https://github.com/bootc-dev/actions/pull/62"
+        }
+      ]
+    },
+    {
+      "repository": "bcvk",
+      "id": 45585672466,
+      "url": "https://github.com/bootc-dev/bcvk/actions/runs/45585672466",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T09:28:05Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bcvk",
+      "id": 45875374938,
+      "url": "https://github.com/bootc-dev/bcvk/actions/runs/45875374938",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-26T18:22:19Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 425,
+          "url": "https://github.com/bootc-dev/bcvk/pull/425"
+        }
+      ]
+    },
+    {
+      "repository": "bcvk",
+      "id": 45879883742,
+      "url": "https://github.com/bootc-dev/bcvk/actions/runs/45879883742",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-26T18:56:51Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 425,
+          "url": "https://github.com/bootc-dev/bcvk/pull/425"
+        }
+      ]
+    },
+    {
+      "repository": "bcvk",
+      "id": 46207498340,
+      "url": "https://github.com/bootc-dev/bcvk/actions/runs/46207498340",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T00:40:14Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 420,
+          "url": "https://github.com/bootc-dev/bcvk/pull/420"
+        }
+      ]
+    },
+    {
+      "repository": "bootc",
+      "id": 45111143178,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45111143178",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T04:19:25Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45120061132,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45120061132",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T05:48:26Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45127122345,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45127122345",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T06:52:45Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45132568792,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45132568792",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T07:38:25Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45135994465,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45135994465",
+      "name": "PR Fix Agent",
+      "path": ".github/workflows/fix.lock.yml",
+      "createdAt": "2026-11-23T08:06:44Z",
+      "conclusion": "skipped",
+      "kind": "fix",
+      "pullRequests": [
+        {
+          "number": 2680,
+          "url": "https://github.com/bootc-dev/bootc/pull/2680"
+        }
+      ]
+    },
+    {
+      "repository": "bootc",
+      "id": 45135994511,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45135994511",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T08:06:44Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 2680,
+          "url": "https://github.com/bootc-dev/bootc/pull/2680"
+        }
+      ]
+    },
+    {
+      "repository": "bootc",
+      "id": 45137777507,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45137777507",
+      "name": "Drafter",
+      "path": ".github/workflows/drafter.lock.yml",
+      "createdAt": "2026-11-23T08:20:07Z",
+      "conclusion": "skipped",
+      "kind": "drafter",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45137777670,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45137777670",
+      "name": "Drafter",
+      "path": ".github/workflows/drafter.lock.yml",
+      "createdAt": "2026-11-23T08:20:07Z",
+      "conclusion": "skipped",
+      "kind": "drafter",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45147924879,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45147924879",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T09:32:10Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45149822268,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45149822268",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T09:44:57Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45188419114,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45188419114",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T13:53:31Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45247827454,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45247827454",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T19:20:01Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45253509462,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45253509462",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T19:52:55Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45335930556,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45335930556",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T05:48:51Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45336879241,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45336879241",
+      "name": "PR Fix Agent",
+      "path": ".github/workflows/fix.lock.yml",
+      "createdAt": "2026-11-24T05:57:11Z",
+      "conclusion": "skipped",
+      "kind": "fix",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45375964402,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45375964402",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T10:33:50Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45415698074,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45415698074",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T14:34:58Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45423608676,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45423608676",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T15:16:35Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45423644901,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45423644901",
+      "name": "PR Fix Agent",
+      "path": ".github/workflows/fix.lock.yml",
+      "createdAt": "2026-11-24T15:16:47Z",
+      "conclusion": "skipped",
+      "kind": "fix",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45428226447,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45428226447",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T15:40:24Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45433010877,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45433010877",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T16:05:19Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45485864895,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45485864895",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T20:55:51Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45489401654,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45489401654",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T21:16:24Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45490341154,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45490341154",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T21:21:53Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45495492188,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45495492188",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T21:52:53Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45508942383,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45508942383",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-24T23:19:14Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45541591378,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45541591378",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T03:40:27Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45547337795,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45547337795",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T04:31:15Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45549983817,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45549983817",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T04:54:59Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45552449058,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45552449058",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T05:16:42Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45556510925,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45556510925",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T05:51:59Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45558666821,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45558666821",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T06:10:37Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45562362135,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45562362135",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T06:40:33Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45577585882,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45577585882",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T08:35:13Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45578066422,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45578066422",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T08:38:29Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45598728675,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45598728675",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T10:50:02Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45620834871,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45620834871",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T13:10:10Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45644092302,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45644092302",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T15:20:43Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45680106906,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45680106906",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T18:55:53Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45682477426,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45682477426",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-25T19:10:06Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45750426690,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45750426690",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-26T03:40:32Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45884763190,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45884763190",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-26T19:35:22Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45885795623,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45885795623",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-26T19:43:49Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45885938105,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45885938105",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-26T19:45:00Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45889819591,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45889819591",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-26T20:16:21Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45889929357,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45889929357",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-26T20:17:13Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 45939019472,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/45939019472",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-27T04:16:55Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 46080310716,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46080310716",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-27T23:03:44Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 46088892924,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46088892924",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-28T00:37:40Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 46095914143,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46095914143",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-28T02:00:37Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 46158825607,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46158825607",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-28T15:14:36Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 46188782933,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46188782933",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-28T20:54:03Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 46207378569,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46207378569",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T00:38:47Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 2702,
+          "url": "https://github.com/bootc-dev/bootc/pull/2702"
+        }
+      ]
+    },
+    {
+      "repository": "bootc",
+      "id": 46207387432,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46207387432",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T00:38:54Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 2638,
+          "url": "https://github.com/bootc-dev/bootc/pull/2638"
+        }
+      ]
+    },
+    {
+      "repository": "bootc",
+      "id": 46315183072,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46315183072",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T21:59:24Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": []
+    },
+    {
+      "repository": "bootc",
+      "id": 46322218859,
+      "url": "https://github.com/bootc-dev/bootc/actions/runs/46322218859",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T23:14:25Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 2702,
+          "url": "https://github.com/bootc-dev/bootc/pull/2702"
+        }
+      ]
+    },
+    {
+      "repository": "gh-agentic-workflows",
+      "id": 45138524434,
+      "url": "https://github.com/bootc-dev/gh-agentic-workflows/actions/runs/45138524434",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-23T08:25:43Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 135,
+          "url": "https://github.com/bootc-dev/gh-agentic-workflows/pull/135"
+        }
+      ]
+    },
+    {
+      "repository": "infra",
+      "id": 46207618135,
+      "url": "https://github.com/bootc-dev/infra/actions/runs/46207618135",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T00:41:41Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 306,
+          "url": "https://github.com/bootc-dev/infra/pull/306"
+        }
+      ]
+    },
+    {
+      "repository": "infra",
+      "id": 46207627678,
+      "url": "https://github.com/bootc-dev/infra/actions/runs/46207627678",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T00:41:48Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 308,
+          "url": "https://github.com/bootc-dev/infra/pull/308"
+        }
+      ]
+    },
+    {
+      "repository": "infra",
+      "id": 46207637355,
+      "url": "https://github.com/bootc-dev/infra/actions/runs/46207637355",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T00:41:55Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 310,
+          "url": "https://github.com/bootc-dev/infra/pull/310"
+        }
+      ]
+    },
+    {
+      "repository": "infra",
+      "id": 46207644976,
+      "url": "https://github.com/bootc-dev/infra/actions/runs/46207644976",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T00:42:01Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 309,
+          "url": "https://github.com/bootc-dev/infra/pull/309"
+        }
+      ]
+    },
+    {
+      "repository": "infra",
+      "id": 46210692586,
+      "url": "https://github.com/bootc-dev/infra/actions/runs/46210692586",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T01:20:11Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 308,
+          "url": "https://github.com/bootc-dev/infra/pull/308"
+        }
+      ]
+    },
+    {
+      "repository": "infra",
+      "id": 46262197458,
+      "url": "https://github.com/bootc-dev/infra/actions/runs/46262197458",
+      "name": "PR Review Agent",
+      "path": ".github/workflows/review.lock.yml",
+      "createdAt": "2026-11-29T12:25:34Z",
+      "conclusion": "skipped",
+      "kind": "review",
+      "pullRequests": [
+        {
+          "number": 306,
+          "url": "https://github.com/bootc-dev/infra/pull/306"
+        }
+      ]
+    }
+  ],
+  "commentAic": [],
+  "coverage": {
+    "repositories": {
+      "included": 23,
+      "failed": []
+    },
+    "aic": {
+      "relevantRuns": 68,
+      "eligibleRuns": 0,
+      "runsWithValues": 0,
+      "artifactBackedRuns": 0,
+      "commentBackedRuns": 0,
+      "ineligibleRuns": 68,
+      "missingOrExpired": 0,
+      "total": null
+    }
+  },
+  "errors": []
+}
