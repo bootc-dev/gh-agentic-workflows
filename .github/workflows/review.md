@@ -23,8 +23,8 @@ tools:
   bash: ["*"]
   github:
     toolsets: [default]
-    # See drafter.md: trusts our own bot's authored content (e.g. issues it
-    # files) so it isn't filtered out by integrity checks on this public repo.
+    # Trusts our own bot's authored content (e.g. issues it files) so it
+    # isn't filtered out by integrity checks on this public repo.
     min-integrity: approved
     trusted-users: ["${{ vars.GH_AW_APP_BOT_SLUG }}"]
 
@@ -44,9 +44,11 @@ safe-outputs:
     max: 2
     allowed: ["agent/fixme", "agent/lgtm"]
 
-# See drafter.md for why this is a plain job pair instead of safe-outputs.
+# A plain job pair instead of safe-outputs: removal must also run when the
+# agent fails or times out, which safe-outputs' success-gated handlers can't
+# guarantee.
 jobs:
-  # See drafter.md: depending on pre_activation (not activation) makes gh-aw's
+  # Depending on pre_activation (not activation) makes gh-aw's
   # compiler automatically thread this job into activation's own needs, so
   # agent transitively waits for the label to be added first.
   add_working_label:
@@ -64,8 +66,8 @@ jobs:
           private-key: ${{ secrets.GH_AW_APP_PRIVATE_KEY }}
       - name: Add agent/review-working label
         # PR_NUMBER/REPO must be passed via env: rather than inlined
-        # directly into the run: script below (as `${{ github.* }}`): see
-        # drafter.md's equivalent step for why -- gh-aw's compiler silently
+        # directly into the run: script below (as `${{ github.* }}`):
+        # gh-aw's compiler silently
         # drops GH_TOKEN (and anything else already in this env: block)
         # when it sanitizes an inline `${{ github.* }}` expression it finds
         # in run:, due to a type-assertion bug in that compiler pass.
@@ -80,8 +82,8 @@ jobs:
     needs: [pre_activation, activation, agent, detection, safe_outputs]
     # Only tear down the label this same run put up: gating on this run's own
     # pre_activation output (not just "always()") stops a run whose real work
-    # never started from clearing an in-progress signal it never set. See
-    # fix.md's equivalent job for the live incident this defends against.
+    # never started from clearing an in-progress signal it never set (see
+    # README.md's per-workflow working label note).
     if: always() && needs.pre_activation.outputs.activated == 'true'
     runs-on: ubuntu-26.04
     permissions:
@@ -129,8 +131,8 @@ The code agent has opened or updated a pull request
    Always use `event: COMMENT` for the review itself — never
    `REQUEST_CHANGES` or `APPROVE`. GitHub silently downgrades both of those
    to `COMMENT` whenever the reviewing identity matches the PR author's
-   identity (as it does here, since both this workflow and `drafter.md`
-   act as the same bot account), so requesting either would be misleading
+   identity (as it does when the pipeline's bot account opened the PR),
+   so requesting either would be misleading
    about what actually happens. The labels below are what
    actually carry the fix/merge decision.
 
@@ -142,13 +144,10 @@ The code agent has opened or updated a pull request
   exactly one of them applied after you finish, never both and never
   neither. Always remove the other one first (removal of a label that
   isn't present is a harmless no-op).
-- Be specific in your feedback when applying `agent/fixme` — it will be read
-  by another agent (`fix.md`) that will attempt to address it
-  automatically.
+- Be specific in your feedback when applying `agent/fixme` — whoever
+  addresses it works from your review alone.
 - Don't apply `agent/fixme` solely over the wording of an existing commit
   message on this branch. `merge.yml` squashes every commit using this PR's
   title and body, not the raw commit log, so individual commit messages
   never appear in the final history — review the code and the PR
-  description, not commit-by-commit hygiene. (`fix.md` also has no way to
-  reword an existing commit without a real file change to attach it to, so
-  this kind of feedback would be a dead end anyway.)
+  description, not commit-by-commit hygiene.

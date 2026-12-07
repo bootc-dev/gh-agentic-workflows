@@ -58,9 +58,9 @@ Installs the required labels on a repository for the issue → PR → review →
 
 The script creates or updates the following labels:
 
-- **`agent/code`** (green) — Triggers the drafter agent. When applied to an issue, the drafter agent reads the issue, implements the change, validates it, and opens a pull request.
+- **`agent/code`** (green) — Triggered the drafter agent, which is disabled (see the top-level README's "Disabled: drafter and fix"); it does nothing now.
 
-- **`agent/fixme`** (red) — Applied by the review workflow when a PR needs work. The fix workflow consumes this label, reads the reviewer's feedback, and pushes a fix commit.
+- **`agent/fixme`** (red) — Applied by the review workflow when a PR needs work, for a human to address.
 
 - **`agent/lgtm`** (green) — Applied by the review workflow when a PR is approved and ready to merge. The merge workflow automatically merges PRs with this label.
 

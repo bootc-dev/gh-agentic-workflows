@@ -30,7 +30,7 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           set -euo pipefail
-          # drafter.md opens PRs as drafts; gh pr merge refuses drafts outright.
+          # Agent PRs may be drafts; gh pr merge refuses drafts outright.
           # Also do this before waiting on CI below: some repos skip CI on
           # drafts entirely, so flipping to ready-for-review first ensures
           # any draft-gated checks actually get triggered.
