@@ -8,9 +8,7 @@ setup:
     #!/usr/bin/env bash
     set -euo pipefail
     wanted="{{ gh_aw_version }}"
-    # Ask gh-aw itself: `gh extension list` needs gh to be logged in, and it
-    # isn't in the agent sandbox, where the CLI is pre-installed (see
-    # .github/workflows/shared/workflow-tools.md).
+    # Ask gh-aw itself: `gh extension list` needs gh to be logged in.
     if version=$(gh aw version 2>&1); then
         installed=$(awk '{print $NF}' <<<"$version")
         if [ "$installed" = "$wanted" ]; then
@@ -24,7 +22,7 @@ setup:
 
 # Compile all gh-aw workflow .md sources to .lock.yml (run `just setup` first).
 compile:
-    gh aw compile drafter review fix queue-triage ci-triage --approve
+    gh aw compile review queue-triage ci-triage --approve
 
 # Setup + compile in one step.
 all: setup compile

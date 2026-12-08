@@ -10,10 +10,9 @@ name: Upgrade gh-aw
 # Renovate must not touch .github/workflows/*.lock.yml or
 # .github/aw/actions-lock.json directly (see README's Roadmap) — those
 # files are compiler output, and this workflow is the intended,
-# compiler-aware way they change. The App used below already needs
-# `workflows: write` on its installation, same as drafter.md/fix.md
-# already require to push lock-file changes (see README's setup
-# checklist).
+# compiler-aware way they change. The App used below needs
+# `workflows: write` on its installation to push lock-file changes (see
+# README's setup checklist).
 
 on:
   schedule:

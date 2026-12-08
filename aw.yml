@@ -1,13 +1,12 @@
 manifest-version: "1"
 name: gh-agentic-workflows
 description: >-
-  Autonomous issue -> draft PR -> review -> fix -> merge pipeline built on
-  gh-aw (GitHub Agentic Workflows).
+  Review -> merge pipeline built on gh-aw (GitHub Agentic Workflows). The
+  drafter and fix agents are disabled until agent pull requests come from a
+  separate sandbox organization; see README.md.
 min-version: v0.81.6
 includes:
-  - .github/workflows/drafter.md
   - .github/workflows/review.md
-  - .github/workflows/fix.md
   - .github/workflows/merge.yml
   - .github/workflows/install-labels.yml
   - .github/workflows/upgrade.yml
